@@ -3,7 +3,7 @@ import { Canvas, useFrame } from "@react-three/fiber";
 import { ContactShadows, Environment, Lightformer, useGLTF } from "@react-three/drei";
 import * as THREE from "three";
 
-const MODEL_URL = "/models/miss-minutes.glb";
+const MODEL_URL = `${import.meta.env.BASE_URL}models/miss-minutes.glb`;
 
 // Pointer position across the whole window, normalised to -1..1.
 const pointer = { x: 0, y: 0 };

@@ -116,7 +116,7 @@ export function MobileAppPreview() {
 
           <div className="flex items-center gap-2">
             <div className="w-6 h-6 rounded-full overflow-hidden border border-[#f78701]/60">
-              <img src="/favicon.png" alt="Logo" className="w-full h-full object-cover" />
+              <img src={`${import.meta.env.BASE_URL}favicon.png`} alt="Logo" className="w-full h-full object-cover" />
             </div>
             <span className="font-semibold text-sm tracking-tight text-[#f9fce8]">Miss Minutes</span>
           </div>
@@ -209,7 +209,7 @@ export function MobileAppPreview() {
                 </div>
                 
                 <div className="w-24 h-24 mx-auto mb-3 rounded-full border-2 border-[#f78701] p-1 bg-[#0d0f14] shadow-[0_0_20px_rgba(247,135,1,0.25)] flex items-center justify-center">
-                  <img src="/favicon.png" alt="Miss Minutes" className="w-full h-full object-contain" />
+                  <img src={`${import.meta.env.BASE_URL}favicon.png`} alt="Miss Minutes" className="w-full h-full object-contain" />
                 </div>
 
                 <h4 className="font-bold text-base text-[#f9fce8]">Ready to assist.</h4>
@@ -339,7 +339,7 @@ export function MobileAppPreview() {
               <div>
                 <div className="flex items-center justify-between pb-4 border-b border-white/5">
                   <div className="flex items-center gap-2.5">
-                    <img src="/favicon.png" alt="Miss Minutes" className="w-8 h-8 rounded-full border border-[#f78701]" />
+                    <img src={`${import.meta.env.BASE_URL}favicon.png`} alt="Miss Minutes" className="w-8 h-8 rounded-full border border-[#f78701]" />
                     <div>
                       <div className="font-bold text-sm text-[#f9fce8]">Miss Minutes</div>
                       <div className="text-[10px] font-mono text-[#8b949e]">Cloud Brain Node</div>

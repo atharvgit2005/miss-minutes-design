@@ -24,7 +24,7 @@ export function SuiteNav({ currentMode, onSelectMode }: SuiteNavProps) {
         {/* Brand */}
         <div className="flex items-center gap-2.5">
           <div className="w-7 h-7 rounded-full overflow-hidden border border-[#f78701] shadow-sm flex-shrink-0">
-            <img src="/favicon.png" alt="Miss Minutes" className="w-full h-full object-cover" />
+            <img src={`${import.meta.env.BASE_URL}favicon.png`} alt="Miss Minutes" className="w-full h-full object-cover" />
           </div>
           <div>
             <span className="font-extrabold text-sm tracking-tight text-white hidden sm:inline">

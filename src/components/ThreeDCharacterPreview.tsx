@@ -4,8 +4,10 @@ import { OrbitControls, useGLTF, Environment, Float } from '@react-three/drei';
 import * as THREE from 'three';
 import { Sparkles, RotateCcw, Eye, Sun, Layers } from 'lucide-react';
 
+const MODEL_PATH = `${import.meta.env.BASE_URL}models/miss-minutes.glb`;
+
 function CharacterModel({ waving, wireframe }: { waving: boolean; wireframe: boolean }) {
-  const { scene } = useGLTF('/models/miss-minutes.glb');
+  const { scene } = useGLTF(MODEL_PATH);
   const groupRef = useRef<THREE.Group>(null);
 
   // Traverse materials to support wireframe toggle
@@ -126,4 +128,4 @@ export function ThreeDCharacterPreview() {
   );
 }
 
-useGLTF.preload('/models/miss-minutes.glb');
+useGLTF.preload(MODEL_PATH);

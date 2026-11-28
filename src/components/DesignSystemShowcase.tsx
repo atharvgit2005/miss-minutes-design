@@ -150,7 +150,7 @@ export function DesignSystemShowcase() {
 
             <div className="w-56 h-56 flex items-center justify-center p-4 bg-[#0d0f14]/60 rounded-2xl border border-white/5 shadow-inner">
               <img
-                src={`/figma-svgs/${selectedVector.file}`}
+                src={`${import.meta.env.BASE_URL}figma-svgs/${selectedVector.file}`}
                 alt={selectedVector.name}
                 className="max-w-full max-h-full object-contain filter drop-shadow-[0_10px_20px_rgba(247,135,1,0.2)]"
               />
@@ -163,7 +163,7 @@ export function DesignSystemShowcase() {
 
             <div className="mt-5 flex gap-3">
               <a
-                href={`/figma-svgs/${selectedVector.file}`}
+                href={`${import.meta.env.BASE_URL}figma-svgs/${selectedVector.file}`}
                 target="_blank"
                 rel="noreferrer"
                 className="px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-xs font-mono text-[#f9fce8] border border-white/10 flex items-center gap-1.5 transition active:scale-95"
@@ -172,7 +172,7 @@ export function DesignSystemShowcase() {
                 <span>Open Raw SVG</span>
               </a>
               <a
-                href={`/figma-svgs/${selectedVector.file}`}
+                href={`${import.meta.env.BASE_URL}figma-svgs/${selectedVector.file}`}
                 download={selectedVector.file}
                 className="px-4 py-2 rounded-xl bg-[#f78701] hover:bg-[#d94f0c] text-xs font-mono text-white flex items-center gap-1.5 transition active:scale-95 shadow-md"
               >
