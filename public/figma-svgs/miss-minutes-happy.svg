@@ -1,0 +1,111 @@
+<svg width="500" height="500" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="faceGrad" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FFA62B" />
+      <stop offset="55%" stop-color="#F78701" />
+      <stop offset="90%" stop-color="#D94F0C" />
+      <stop offset="100%" stop-color="#9C2700" />
+    </radialGradient>
+    <radialGradient id="eyeGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="70%" stop-color="#FFFEE2" />
+      <stop offset="100%" stop-color="#F4ECC2" />
+    </radialGradient>
+  </defs>
+
+  <!-- BACKGROUND GLOW & SHADOW -->
+  <g id="Base-Shadow">
+    <ellipse cx="250" cy="460" rx="140" ry="20" fill="#000000" opacity="0.18" />
+  </g>
+
+  <!-- CLOCK BODY -->
+  <g id="Clock-Body">
+    <circle cx="250" cy="250" r="210" fill="#5C1600" />
+    <circle cx="250" cy="250" r="202" fill="url(#faceGrad)" stroke="#FFAE33" stroke-width="4" />
+    <circle cx="250" cy="250" r="186" fill="none" stroke="#FFAE33" stroke-width="3" stroke-dasharray="6 10" opacity="0.75" />
+  </g>
+
+  <!-- TICK MARKS (12 Hours) -->
+  <g id="Tick-Marks" stroke="#3A0D00" stroke-linecap="round">
+    <line x1="250" y1="62" x2="250" y2="82" stroke-width="8" />
+    <line x1="344" y1="87" x2="334" y2="104" stroke-width="5" />
+    <line x1="413" y1="156" x2="396" y2="166" stroke-width="5" />
+    <line x1="438" y1="250" x2="418" y2="250" stroke-width="8" />
+    <line x1="413" y1="344" x2="396" y2="334" stroke-width="5" />
+    <line x1="344" y1="413" x2="334" y2="396" stroke-width="5" />
+    <line x1="250" y1="438" x2="250" y2="418" stroke-width="8" />
+    <line x1="156" y1="413" x2="166" y2="396" stroke-width="5" />
+    <line x1="87" y1="344" x2="104" y2="334" stroke-width="5" />
+    <line x1="62" y1="250" x2="82" y2="250" stroke-width="8" />
+    <line x1="87" y1="156" x2="104" y2="166" stroke-width="5" />
+    <line x1="156" y1="87" x2="166" y2="104" stroke-width="5" />
+  </g>
+
+  <!-- CLOCK HANDS -->
+  <g id="Hands">
+    <!-- Hour Hand (pointing toward ~10:00) -->
+    <line x1="250" y1="250" x2="165" y2="165" stroke="#3A0D00" stroke-width="9" stroke-linecap="round" />
+    <polygon points="155,155 168,172 178,162" fill="#3A0D00" />
+    
+    <!-- Minute Hand (pointing toward ~2:00) -->
+    <line x1="250" y1="250" x2="335" y2="145" stroke="#4F1100" stroke-width="7" stroke-linecap="round" />
+    <polygon points="345,135 328,145 338,155" fill="#4F1100" />
+    
+    <!-- Center Pivot -->
+    <circle cx="250" cy="250" r="11" fill="#F8C51F" stroke="#3A0D00" stroke-width="4" />
+  </g>
+
+  <!-- CHEEKS -->
+  <g id="Rosy-Cheeks">
+    <ellipse cx="160" cy="275" rx="22" ry="14" fill="#FF5226" opacity="0.45" />
+    <ellipse cx="340" cy="275" rx="22" ry="14" fill="#FF5226" opacity="0.45" />
+  </g>
+
+  <!-- LEFT EYE -->
+  <g id="Left-Eye">
+    <ellipse cx="185" cy="200" rx="35" ry="48" fill="url(#eyeGrad)" stroke="#3A0D00" stroke-width="6" />
+    <ellipse cx="187" cy="202" rx="17" ry="24" fill="#1C0600" />
+    <!-- Catchlights -->
+    <circle cx="181" cy="191" r="7" fill="#FFFFFF" />
+    <circle cx="193" cy="204" r="3.5" fill="#FFFFFF" />
+    <!-- Eyelashes -->
+    <path d="M 160 156 Q 162 144 158 134" stroke="#3A0D00" stroke-width="4" stroke-linecap="round" />
+    <path d="M 185 152 Q 186 140 186 130" stroke="#3A0D00" stroke-width="4" stroke-linecap="round" />
+    <path d="M 210 156 Q 214 144 218 136" stroke="#3A0D00" stroke-width="4" stroke-linecap="round" />
+    <!-- Eyebrow -->
+    <path d="M 160 144 Q 185 130 210 148" fill="none" stroke="#3A0D00" stroke-width="7" stroke-linecap="round" />
+  </g>
+
+  <!-- RIGHT EYE -->
+  <g id="Right-Eye">
+    <ellipse cx="315" cy="200" rx="35" ry="48" fill="url(#eyeGrad)" stroke="#3A0D00" stroke-width="6" />
+    <ellipse cx="313" cy="202" rx="17" ry="24" fill="#1C0600" />
+    <!-- Catchlights -->
+    <circle cx="307" cy="191" r="7" fill="#FFFFFF" />
+    <circle cx="319" cy="204" r="3.5" fill="#FFFFFF" />
+    <!-- Eyelashes -->
+    <path d="M 290 156 Q 286 144 282 136" stroke="#3A0D00" stroke-width="4" stroke-linecap="round" />
+    <path d="M 315 152 Q 314 140 314 130" stroke="#3A0D00" stroke-width="4" stroke-linecap="round" />
+    <path d="M 340 156 Q 338 144 342 134" stroke="#3A0D00" stroke-width="4" stroke-linecap="round" />
+    <!-- Eyebrow -->
+    <path d="M 290 148 Q 315 130 340 144" fill="none" stroke="#3A0D00" stroke-width="7" stroke-linecap="round" />
+  </g>
+
+  <!-- NOSE -->
+  <g id="Nose">
+    <circle cx="250" cy="270" r="5" fill="#B33E00" />
+  </g>
+
+  <!-- MOUTH (Happy Open Smile with Teeth & Tongue) -->
+  <g id="Mouth-Happy">
+    <!-- Mouth Cavity -->
+    <path d="M 188 304 Q 250 376 312 304 Q 250 324 188 304 Z" fill="#8C1700" stroke="#3A0D00" stroke-width="6" stroke-linejoin="round" />
+    <!-- Teeth -->
+    <path d="M 194 305 Q 250 318 306 305 C 298 316 260 322 194 305 Z" fill="#FFFEE2" />
+    <!-- Tongue -->
+    <path d="M 220 336 Q 250 316 280 336 Q 250 370 220 336 Z" fill="#F87272" />
+    <!-- Dimples -->
+    <path d="M 178 296 Q 184 306 194 308" fill="none" stroke="#3A0D00" stroke-width="5" stroke-linecap="round" />
+    <path d="M 322 296 Q 316 306 306 308" fill="none" stroke="#3A0D00" stroke-width="5" stroke-linecap="round" />
+  </g>
+</svg>

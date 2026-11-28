@@ -1,0 +1,14 @@
+{
+  "name": "Minutes — Personal Companion",
+  "short_name": "Minutes",
+  "description": "Your always-on AI assistant and productivity companion.",
+  "start_url": "/#/app",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f4f2",
+  "theme_color": "#0d0d0d",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/favicon.png", "sizes": "96x96", "type": "image/png" }
+  ]
+}

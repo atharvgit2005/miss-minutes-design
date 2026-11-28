@@ -1,0 +1,141 @@
+<svg width="600" height="750" viewBox="0 0 600 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="fbFaceGrad" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FFA62B" />
+      <stop offset="55%" stop-color="#F78701" />
+      <stop offset="90%" stop-color="#D94F0C" />
+      <stop offset="100%" stop-color="#9C2700" />
+    </radialGradient>
+    <radialGradient id="fbEyeGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="70%" stop-color="#FFFEE2" />
+      <stop offset="100%" stop-color="#F4ECC2" />
+    </radialGradient>
+  </defs>
+
+  <!-- GROUND SHADOW -->
+  <g id="Ground-Shadow">
+    <ellipse cx="300" cy="710" rx="190" ry="24" fill="#000000" opacity="0.22" />
+  </g>
+
+  <!-- LEGS & SHOES (BEHIND BODY) -->
+  <g id="Left-Leg-And-Shoe">
+    <!-- Left Leg -->
+    <path d="M 230 460 Q 220 540 210 630" stroke="#3A0D00" stroke-width="12" stroke-linecap="round" />
+    <!-- Left Shoe (Yellow Cartoon Boot) -->
+    <path d="M 160 635 C 160 615 190 615 210 625 C 235 635 250 645 250 660 C 250 675 230 680 190 680 C 150 680 160 655 160 635 Z" fill="#F8C51F" stroke="#3A0D00" stroke-width="6" stroke-linejoin="round" />
+    <path d="M 180 675 L 245 675" stroke="#D98A00" stroke-width="4" stroke-linecap="round" />
+  </g>
+
+  <g id="Right-Leg-And-Shoe">
+    <!-- Right Leg -->
+    <path d="M 370 460 Q 380 540 390 630" stroke="#3A0D00" stroke-width="12" stroke-linecap="round" />
+    <!-- Right Shoe (Yellow Cartoon Boot) -->
+    <path d="M 440 635 C 440 615 410 615 390 625 C 365 635 350 645 350 660 C 350 675 370 680 410 680 C 450 680 440 655 440 635 Z" fill="#F8C51F" stroke="#3A0D00" stroke-width="6" stroke-linejoin="round" />
+    <path d="M 355 675 L 420 675" stroke="#D98A00" stroke-width="4" stroke-linecap="round" />
+  </g>
+
+  <!-- LEFT ARM & WAVING GLOVE -->
+  <g id="Left-Arm-Waving">
+    <!-- Arm -->
+    <path d="M 120 300 Q 60 250 85 160" stroke="#3A0D00" stroke-width="12" stroke-linecap="round" fill="none" />
+    <!-- Glove Cuff -->
+    <ellipse cx="85" cy="160" rx="18" ry="10" transform="rotate(-30 85 160)" fill="#FFFFFF" stroke="#3A0D00" stroke-width="5" />
+    <!-- Glove Hand (Waving) -->
+    <path d="M 85 155 C 70 140 65 110 80 95 C 92 82 110 90 115 105 C 120 90 135 90 140 105 C 145 92 160 98 158 115 C 158 128 140 160 100 165 Z" fill="#FFFFFF" stroke="#3A0D00" stroke-width="5" stroke-linejoin="round" />
+    <!-- Dart Lines on back of glove -->
+    <line x1="100" y1="130" x2="110" y2="148" stroke="#3A0D00" stroke-width="3" stroke-linecap="round" />
+    <line x1="112" y1="126" x2="120" y2="144" stroke="#3A0D00" stroke-width="3" stroke-linecap="round" />
+    <line x1="124" y1="128" x2="128" y2="142" stroke="#3A0D00" stroke-width="3" stroke-linecap="round" />
+  </g>
+
+  <!-- RIGHT ARM ON HIP -->
+  <g id="Right-Arm-Hip">
+    <!-- Arm -->
+    <path d="M 480 300 Q 550 340 500 420" stroke="#3A0D00" stroke-width="12" stroke-linecap="round" fill="none" />
+    <!-- Glove Cuff -->
+    <ellipse cx="496" cy="418" rx="16" ry="9" transform="rotate(45 496 418)" fill="#FFFFFF" stroke="#3A0D00" stroke-width="5" />
+    <!-- Glove Hand (Resting on Hip) -->
+    <path d="M 488 415 C 470 420 455 410 460 395 C 465 380 485 385 500 405 C 510 418 505 435 488 435 Z" fill="#FFFFFF" stroke="#3A0D00" stroke-width="5" stroke-linejoin="round" />
+  </g>
+
+  <!-- CLOCK BODY -->
+  <g id="Clock-Body">
+    <circle cx="300" cy="290" r="195" fill="#5C1600" />
+    <circle cx="300" cy="290" r="187" fill="url(#fbFaceGrad)" stroke="#FFAE33" stroke-width="4" />
+    <circle cx="300" cy="290" r="172" fill="none" stroke="#FFAE33" stroke-width="3" stroke-dasharray="6 10" opacity="0.75" />
+  </g>
+
+  <!-- TICK MARKS (12 Hours) -->
+  <g id="Tick-Marks" stroke="#3A0D00" stroke-linecap="round">
+    <line x1="300" y1="115" x2="300" y2="135" stroke-width="7" />
+    <line x1="387" y1="138" x2="378" y2="154" stroke-width="4.5" />
+    <line x1="452" y1="203" x2="436" y2="212" stroke-width="4.5" />
+    <line x1="475" y1="290" x2="455" y2="290" stroke-width="7" />
+    <line x1="452" y1="377" x2="436" y2="368" stroke-width="4.5" />
+    <line x1="387" y1="442" x2="378" y2="426" stroke-width="4.5" />
+    <line x1="300" y1="465" x2="300" y2="445" stroke-width="7" />
+    <line x1="213" y1="442" x2="222" y2="426" stroke-width="4.5" />
+    <line x1="148" y1="377" x2="164" y2="368" stroke-width="4.5" />
+    <line x1="125" y1="290" x2="145" y2="290" stroke-width="7" />
+    <line x1="148" y1="203" x2="164" y2="212" stroke-width="4.5" />
+    <line x1="213" y1="138" x2="222" y2="154" stroke-width="4.5" />
+  </g>
+
+  <!-- CLOCK HANDS -->
+  <g id="Hands">
+    <line x1="300" y1="290" x2="222" y2="212" stroke="#3A0D00" stroke-width="8" stroke-linecap="round" />
+    <polygon points="212,202 225,218 234,209" fill="#3A0D00" />
+    <line x1="300" y1="290" x2="378" y2="192" stroke="#4F1100" stroke-width="6.5" stroke-linecap="round" />
+    <polygon points="388,182 372,192 381,201" fill="#4F1100" />
+    <circle cx="300" cy="290" r="10" fill="#F8C51F" stroke="#3A0D00" stroke-width="4" />
+  </g>
+
+  <!-- CHEEKS -->
+  <g id="Rosy-Cheeks">
+    <ellipse cx="215" cy="315" rx="20" ry="13" fill="#FF5226" opacity="0.45" />
+    <ellipse cx="385" cy="315" rx="20" ry="13" fill="#FF5226" opacity="0.45" />
+  </g>
+
+  <!-- LEFT EYE -->
+  <g id="Left-Eye">
+    <ellipse cx="240" cy="245" rx="32" ry="44" fill="url(#fbEyeGrad)" stroke="#3A0D00" stroke-width="5.5" />
+    <ellipse cx="242" cy="247" rx="15" ry="22" fill="#1C0600" />
+    <circle cx="236" cy="237" r="6.5" fill="#FFFFFF" />
+    <circle cx="247" cy="249" r="3" fill="#FFFFFF" />
+    <!-- Lashes -->
+    <path d="M 216 205 Q 218 194 214 185" stroke="#3A0D00" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 240 201 Q 241 190 241 181" stroke="#3A0D00" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 264 205 Q 268 194 272 187" stroke="#3A0D00" stroke-width="3.5" stroke-linecap="round" />
+    <!-- Eyebrow -->
+    <path d="M 216 194 Q 240 181 264 197" fill="none" stroke="#3A0D00" stroke-width="6.5" stroke-linecap="round" />
+  </g>
+
+  <!-- RIGHT EYE -->
+  <g id="Right-Eye">
+    <ellipse cx="360" cy="245" rx="32" ry="44" fill="url(#fbEyeGrad)" stroke="#3A0D00" stroke-width="5.5" />
+    <ellipse cx="358" cy="247" rx="15" ry="22" fill="#1C0600" />
+    <circle cx="352" cy="237" r="6.5" fill="#FFFFFF" />
+    <circle cx="363" cy="249" r="3" fill="#FFFFFF" />
+    <!-- Lashes -->
+    <path d="M 336 205 Q 332 194 328 187" stroke="#3A0D00" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 360 201 Q 359 190 359 181" stroke="#3A0D00" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 384 205 Q 382 194 386 185" stroke="#3A0D00" stroke-width="3.5" stroke-linecap="round" />
+    <!-- Eyebrow -->
+    <path d="M 336 197 Q 360 181 384 194" fill="none" stroke="#3A0D00" stroke-width="6.5" stroke-linecap="round" />
+  </g>
+
+  <!-- NOSE -->
+  <g id="Nose">
+    <circle cx="300" cy="310" r="4.5" fill="#B33E00" />
+  </g>
+
+  <!-- MOUTH (Big Cheerful Smile) -->
+  <g id="Mouth">
+    <path d="M 242 342 Q 300 408 358 342 Q 300 360 242 342 Z" fill="#8C1700" stroke="#3A0D00" stroke-width="5.5" stroke-linejoin="round" />
+    <path d="M 248 343 Q 300 355 352 343 C 344 353 310 359 248 343 Z" fill="#FFFEE2" />
+    <path d="M 272 371 Q 300 353 328 371 Q 300 402 272 371 Z" fill="#F87272" />
+    <path d="M 233 335 Q 238 344 247 346" fill="none" stroke="#3A0D00" stroke-width="4.5" stroke-linecap="round" />
+    <path d="M 367 335 Q 362 344 353 346" fill="none" stroke="#3A0D00" stroke-width="4.5" stroke-linecap="round" />
+  </g>
+</svg>

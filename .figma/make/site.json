@@ -1,0 +1,10 @@
+{
+  "description": "A personal AI productivity companion that manages schedules, tracks focus and habits, recalls useful context, and automates connected devices to help you stay on track.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

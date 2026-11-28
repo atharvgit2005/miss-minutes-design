@@ -1,0 +1,58 @@
+<svg width="500" height="500" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="faceGradBase" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FFA62B" />
+      <stop offset="55%" stop-color="#F78701" />
+      <stop offset="90%" stop-color="#D94F0C" />
+      <stop offset="100%" stop-color="#9C2700" />
+    </radialGradient>
+  </defs>
+
+  <!-- BACKGROUND SHADOW -->
+  <g id="Base-Shadow">
+    <ellipse cx="250" cy="460" rx="140" ry="20" fill="#000000" opacity="0.18" />
+  </g>
+
+  <!-- CLOCK BODY RIM & FACE -->
+  <g id="Clock-Body">
+    <circle cx="250" cy="250" r="210" fill="#5C1600" />
+    <circle cx="250" cy="250" r="202" fill="url(#faceGradBase)" stroke="#FFAE33" stroke-width="4" />
+    <circle cx="250" cy="250" r="186" fill="none" stroke="#FFAE33" stroke-width="3" stroke-dasharray="6 10" opacity="0.75" />
+  </g>
+
+  <!-- TICK MARKS (12 Hours) -->
+  <g id="Tick-Marks" stroke="#3A0D00" stroke-linecap="round">
+    <line x1="250" y1="62" x2="250" y2="82" stroke-width="8" />
+    <line x1="344" y1="87" x2="334" y2="104" stroke-width="5" />
+    <line x1="413" y1="156" x2="396" y2="166" stroke-width="5" />
+    <line x1="438" y1="250" x2="418" y2="250" stroke-width="8" />
+    <line x1="413" y1="344" x2="396" y2="334" stroke-width="5" />
+    <line x1="344" y1="413" x2="334" y2="396" stroke-width="5" />
+    <line x1="250" y1="438" x2="250" y2="418" stroke-width="8" />
+    <line x1="156" y1="413" x2="166" y2="396" stroke-width="5" />
+    <line x1="87" y1="344" x2="104" y2="334" stroke-width="5" />
+    <line x1="62" y1="250" x2="82" y2="250" stroke-width="8" />
+    <line x1="87" y1="156" x2="104" y2="166" stroke-width="5" />
+    <line x1="156" y1="87" x2="166" y2="104" stroke-width="5" />
+  </g>
+
+  <!-- CLOCK HANDS -->
+  <g id="Hands">
+    <line x1="250" y1="250" x2="165" y2="165" stroke="#3A0D00" stroke-width="9" stroke-linecap="round" />
+    <polygon points="155,155 168,172 178,162" fill="#3A0D00" />
+    <line x1="250" y1="250" x2="335" y2="145" stroke="#4F1100" stroke-width="7" stroke-linecap="round" />
+    <polygon points="345,135 328,145 338,155" fill="#4F1100" />
+    <circle cx="250" cy="250" r="11" fill="#F8C51F" stroke="#3A0D00" stroke-width="4" />
+  </g>
+
+  <!-- NOSE -->
+  <g id="Nose">
+    <circle cx="250" cy="270" r="5" fill="#B33E00" />
+  </g>
+
+  <!-- CHEEKS -->
+  <g id="Rosy-Cheeks">
+    <ellipse cx="160" cy="275" rx="22" ry="14" fill="#FF5226" opacity="0.45" />
+    <ellipse cx="340" cy="275" rx="22" ry="14" fill="#FF5226" opacity="0.45" />
+  </g>
+</svg>
