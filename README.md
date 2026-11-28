@@ -1,5 +1,7 @@
 # ⏱️ Miss Minutes — Official UI/UX Design System & App Suite
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-success?style=for-the-badge&logo=github)](https://atharvgit2005.github.io/miss-minutes-design/)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-amber.svg)](https://opensource.org/licenses/MIT)
 [![React](https://img.shields.io/badge/React-19.0-blue.svg)](https://react.dev/)
 [![Three.js](https://img.shields.io/badge/Three.js-WebGL-black.svg)](https://threejs.org/)
@@ -7,6 +9,8 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4.0-38bdf8.svg)](https://tailwindcss.com/)
 
 > **The complete interactive design system, Desktop & Mobile UI previews, 3D character rig, and Figma asset pack for Miss Minutes — your personal AI companion.**
+
+🌐 **Live Interactive App Suite**: [https://atharvgit2005.github.io/miss-minutes-design/](https://atharvgit2005.github.io/miss-minutes-design/)
 
 ---
 
