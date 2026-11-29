@@ -180,19 +180,19 @@ export function MobileAppPreview() {
                   ))}
                 </div>
 
-                <form onSubmit={handleSend} className="flex items-center gap-2">
+                <form onSubmit={handleSend} className="flex items-center gap-2 bg-[#141822] border border-white/10 rounded-full px-3 py-1.5 focus-within:border-[#f78701]/60">
                   <input
                     type="text"
                     value={inputVal}
                     onChange={(e) => setInputVal(e.target.value)}
                     placeholder="Speak or type to Minutes..."
-                    className="flex-1 bg-[#141822] border border-white/10 rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-[#8b949e] focus:outline-none focus:border-[#f78701]"
+                    className="flex-1 bg-transparent px-2 py-1 text-xs text-white placeholder-[#8b949e] focus:outline-none"
                   />
                   <button
                     type="submit"
-                    className="w-9 h-9 rounded-xl bg-[#f78701] hover:bg-[#d94f0c] text-white flex items-center justify-center transition active:scale-95"
+                    className="w-8 h-8 rounded-full bg-[#f78701] hover:bg-[#d94f0c] text-white flex items-center justify-center transition active:scale-95 shrink-0"
                   >
-                    <Send size={15} />
+                    <Send size={14} />
                   </button>
                 </form>
               </div>
@@ -301,7 +301,7 @@ export function MobileAppPreview() {
           )}
         </div>
 
-        {/* Bottom Navigation Pill Bar (40x40 circular active pills) */}
+        {/* Bottom Navigation Pill Bar (52x32 oval active pills) */}
         <div className="h-16 bg-[#141822] border-t border-white/5 px-6 flex items-center justify-around">
           {[
             { id: 'chat', label: 'Chat', icon: MessageSquare },
@@ -320,11 +320,11 @@ export function MobileAppPreview() {
                 }`}
               >
                 <div
-                  className={`w-10 h-10 rounded-full flex items-center justify-center transition-all ${
+                  className={`w-[52px] h-8 rounded-full flex items-center justify-center transition-all ${
                     active ? 'bg-[#f78701]/20 border border-[#f78701]/40 shadow-sm' : ''
                   }`}
                 >
-                  <IconComponent size={19} />
+                  <IconComponent size={18} />
                 </div>
                 <span className="text-[9px] font-medium mt-0.5 tracking-tight">{item.label}</span>
               </button>
